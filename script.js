@@ -4,7 +4,7 @@ const remoteVideo = document.getElementById("remoteVideo");
 const startBtn = document.getElementById("startBtn");
 const hangupBtn = document.getElementById("hangupBtn");
 
-// Use your deployed Render Web Service URL here
+// Use your deployed Render Web Service URL with wss://
 const SIGNAL_URL = "wss://webrtc-signal.onrender.com";
 
 let ws;
