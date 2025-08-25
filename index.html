@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple WebRTC Video Call</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; padding: 20px; gap: 16px; }
+    #videos { display: flex; gap: 12px; }
+    video { width: 45%; border-radius: 12px; border: 2px solid #333; background: #111; }
+    button { padding: 10px 16px; border-radius: 10px; border: none; cursor: pointer; font-weight: 600; }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    #log { font-family: monospace; white-space: pre-wrap; width: 90vw; max-width: 1000px; opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <h1>Simple WebRTC Video Call</h1>
+  <div id="videos">
+    <video id="localVideo" autoplay playsinline muted></video>
+    <video id="remoteVideo" autoplay playsinline></video>
+  </div>
+  <div>
+    <button id="startBtn">Start Call</button>
+    <button id="hangupBtn" disabled>Hang Up</button>
+  </div>
+  <div id="log"></div>
+  <script src="script.js"></script>
+</body>
+</html>
